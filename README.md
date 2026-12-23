@@ -1,5 +1,7 @@
 # Hi 👋, I'm Davi Jatobá
 
+**English** | [Português](https://github.com/DaviJat/DaviJat/blob/main/README.pt-BR.md)
+
 **Full-stack Software Engineer | TypeScript, Vue, Node.js, Laravel**
 
 I'm a software engineer based in Brazil with 3+ years of experience building web applications. I currently work at LinkPJ on an accounting platform for small businesses, with NestJS, PostgreSQL and Vue. I'm also finishing a degree in Computer Engineering at the State University of Feira de Santana (UEFS), where I research machine learning for healthcare.
